@@ -1,0 +1,14 @@
+[project]
+name = "MLProject"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "imutils>=0.5.4",
+    "keras>=3.13.0",
+    "numpy>=2.4.0",
+    "opencv-python>=4.11.0.86",
+    "scikit-learn>=1.8.0",
+    "tensorflow>=2.20.0",
+]
